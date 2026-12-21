@@ -4,10 +4,6 @@
   "banners": null,
   "quick": null,
   "images": null,
-  "prod": {
-    "uid": {
-      "title": "UID TOPUP (BD) pp"
-    }
-  },
+  "prod": null,
   "texts": null
 }
