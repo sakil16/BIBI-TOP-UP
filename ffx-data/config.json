@@ -4,7 +4,8 @@
   "banners": null,
   "quick": null,
   "images": {
-    "lu": "img-lu-1798049072555.png"
+    "lu": "img-lu-1798049072555.png",
+    "wl": "img-wl-1798049251751.png"
   },
   "prod": {
     "uid": {
