@@ -1,7 +1,11 @@
 {
   "logo": "logo-1798048227189.png",
   "ffBanner": "ff-banner-1798049056873.png",
-  "banners": null,
+  "banners": [
+    "banner-1798049378807-3543.jpg",
+    "default:Banner 2.jpg",
+    "default:Banner 3.jpg"
+  ],
   "quick": null,
   "images": {
     "lu": "img-lu-1798049072555.png",
