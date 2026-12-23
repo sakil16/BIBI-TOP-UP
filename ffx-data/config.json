@@ -3,7 +3,9 @@
   "ffBanner": "ff-banner-1798049056873.png",
   "banners": null,
   "quick": null,
-  "images": null,
+  "images": {
+    "lu": "img-lu-1798049072555.png"
+  },
   "prod": {
     "uid": {
       "packages": [
