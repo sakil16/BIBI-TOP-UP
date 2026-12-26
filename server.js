@@ -834,6 +834,33 @@ function handle(req, res) {
     return res.end('400 Bad Request');
   }
 
+  // Google SEO: robots.txt
+  if (pathname === '/robots.txt' && req.method === 'GET') {
+    res.writeHead(200, {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'public, max-age=300'
+    });
+    return res.end(
+      'User-agent: *\n' +
+      'Allow: /\n\n' +
+      'Sitemap: https://bibitopup.cyou/sitemap.xml\n'
+    );
+  }
+
+  // Google SEO: sitemap.xml
+  if (pathname === '/sitemap.xml' && req.method === 'GET') {
+    res.writeHead(200, {
+      'Content-Type': 'application/xml; charset=utf-8',
+      'Cache-Control': 'public, max-age=300'
+    });
+    return res.end(
+      '<?xml version="1.0" encoding="UTF-8"?>\n' +
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+      '<url><loc>https://bibitopup.cyou/</loc></url>' +
+      '</urlset>'
+    );
+  }
+
   if (pathname.startsWith('/api/')) {
     return handleApi(req, res, pathname);
   }
